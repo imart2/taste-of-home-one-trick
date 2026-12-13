@@ -22,6 +22,10 @@ def main():
     assert "\n" not in ENTRY
     assert "Banana bread" in ENTRY
     assert "freeze the bananas black" in ENTRY
+    # The trick must stay causal, not decorative: the thaw syrup is what
+    # darkens and sweetens the loaf, so guard both halves of it.
+    assert "with their syrup" in ENTRY
+    assert "dark, sticky, fragrant" in ENTRY
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY)
